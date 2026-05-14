@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Env files (실제 키 보호)
+.env
+.env.local
+.env.*.local
+
+# 도구 산출물 (사용자 로컬 전용)
+graphify-out/
+.rtk/
+
+# .scratch/ 는 ignore 하지 않는다 — 이슈 트래커 역할이라 커밋 필요.
+#   근거: docs/agents/issue-tracker.md "커밋 정책"
