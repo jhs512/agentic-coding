@@ -1,6 +1,6 @@
 # 05. Cloudflare Pages 배포
 
-Status: 사람필요
+Status: 완료
 
 ## 목적
 
@@ -34,3 +34,8 @@ Status: 사람필요
 ## 의존
 
 - [[04-글-상세-페이지]]
+
+## Comments
+
+- 2026-05-15: 사용자가 외부 콘솔(Cloudflare Pages) 에서 배포 완료. 공개 URL 은 본 리포 외부 (대시보드/대화) 에 보관 — 후속 슬라이스에서 필요 시 별도 노트로 갱신. `_redirects` SPA fallback 동작 여부는 글 상세 URL 직접 진입 검증으로 확인.
+- ADR-0001 준수: CF Pages 가 정적 호스팅만 (Functions/Workers 미사용), publishable 키만 환경변수.

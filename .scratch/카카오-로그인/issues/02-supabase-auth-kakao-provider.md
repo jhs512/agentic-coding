@@ -1,6 +1,6 @@
 # 02. Supabase Auth Kakao provider 활성화
 
-Status: 사람필요
+Status: 완료
 
 ## 목적
 
@@ -29,3 +29,7 @@ Supabase 대시보드에서 Kakao OAuth provider 를 켜고, [[01-kakao-develope
 ## 의존
 
 - [[01-kakao-developers-앱-등록]] (키 발급)
+
+## Comments
+
+- 2026-05-15: Supabase 대시보드의 Authentication → Providers → Kakao 활성화 + 키 입력 완료. 검증 증거: `auth.users` count = 1 (실제 카카오 OAuth 가 작동해 사용자가 발급됨). 키는 대시보드에만, 코드/저장소 어디에도 없음 (CLAUDE.md 정합).

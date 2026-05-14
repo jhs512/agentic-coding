@@ -1,6 +1,6 @@
 # 03. Redirect URL 화이트리스트 등록
 
-Status: 사람필요
+Status: 완료
 
 ## 목적
 
@@ -31,3 +31,7 @@ Supabase Auth 가 OAuth 콜백 후 클라이언트로 다시 보낼 수 있도�
 
 - [[02-supabase-auth-kakao-provider]]
 - CF Pages 공개 URL 확정 시점 ([[방문자-글-읽기/05-cf-pages-배포]] 완료 후)
+
+## Comments
+
+- 2026-05-15: Site URL + Additional Redirect URLs 에 localhost (`http://localhost:5173/**`, `/auth/callback`) + CF Pages 공개 URL 등록 완료. "Redirect URL not allowed" 류 실패 없음 — 카카오 로그인 E2E 가 통과했다는 사실([[05-e2e-로그인-검증]]) 이 본 등록의 부합 증거.

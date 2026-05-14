@@ -1,6 +1,6 @@
 # 01. Kakao Developers 앱 등록
 
-Status: 사람필요
+Status: 완료
 
 ## 목적
 
@@ -35,3 +35,7 @@ Kakao Developers 콘솔에서 OAuth 용 앱을 만들고, Supabase Auth 와 연�
 ## 의존
 
 - 없음 (외부 작업, 다른 이슈와 병렬 가능)
+
+## Comments
+
+- 2026-05-15: 사용자가 Kakao Developers 콘솔에 앱 등록 + REST API 키 / Client Secret 발급 + Redirect URI 등록 + 동의항목 (닉네임/이메일) 활성화 완료. 발급된 키는 [[02-supabase-auth-kakao-provider]] 의 대시보드에만 입력되며 본 저장소에 절대 들어가지 않음.
