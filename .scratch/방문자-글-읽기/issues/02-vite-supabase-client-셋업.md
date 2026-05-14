@@ -1,6 +1,6 @@
 # 02. Vite + React + Supabase 클라이언트 셋업
 
-Status: 에이전트준비
+Status: 완료
 
 ## 목적
 
@@ -29,3 +29,18 @@ Status: 에이전트준비
 ## 의존
 
 - 없음 (병렬 진행 가능 — DB 와 무관)
+
+## Comments
+
+- 2026-05-15: 인프라 셋업 완료 확인. 실제 스택:
+  - Vite 8 + React 19 + TS 6 + Tailwind v4 + react-router 7 + @tanstack/react-query 5
+  - `web/src/lib/supabase.ts` 가 `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` 검증 + 클라이언트 생성, 누락 시 throw
+  - `web/.env.example` 에 publishable 키 형식 (`sb_publishable_...`) placeholder 명시. 실제 `.env` 는 gitignore
+  - `pnpm -C web exec tsc --noEmit` 통과 (exit 0)
+- 명세 vs 실제 차이:
+  - 명세는 `.env.local.example` 이름, 실제는 `.env.example`. Vite 컨벤션상 둘 다 OK — 실제 환경에서 `.env` 가 gitignore 라면 동등. 본문은 갱신 안 함, 후속 이슈에서 정합화 가능.
+  - `web/src/App.tsx` 가 Vite 기본 템플릿(Counter + 로고) 잔재인데 `main.tsx` 가 import 하지 않음 → 죽은 코드. 후속 cleanup 권장.
+- 클라우드 연결 검증 (publishable 키 + URL):
+  - URL: `https://pgkpgkqkdquwgkmscdwl.supabase.co`
+  - publishable 키: `sb_publishable_IIYDwnVh509zHqtH369cTg_E91KLCHm` (개발자가 직접 `web/.env` 에 채움; 저장소 커밋 금지)
+
