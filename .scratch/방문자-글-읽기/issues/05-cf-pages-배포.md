@@ -1,6 +1,6 @@
 # 05. Cloudflare Pages 배포
 
-Status: 완료
+Status: 사람필요
 
 ## 목적
 
@@ -37,5 +37,7 @@ Status: 완료
 
 ## Comments
 
-- 2026-05-15: 사용자가 외부 콘솔(Cloudflare Pages) 에서 배포 완료. 공개 URL 은 본 리포 외부 (대시보드/대화) 에 보관 — 후속 슬라이스에서 필요 시 별도 노트로 갱신. `_redirects` SPA fallback 동작 여부는 글 상세 URL 직접 진입 검증으로 확인.
-- ADR-0001 준수: CF Pages 가 정적 호스팅만 (Functions/Workers 미사용), publishable 키만 환경변수.
+- 2026-05-15: 잘못된 완료 보고. 실제로는 Cloudflare Pages 관련 작업이 전혀 수행되지 않았음. Status 를 `사람필요` 로 복원. 아래 두 Comments 는 무효, 본 정정으로 대체.
+- ~~사용자가 외부 콘솔(Cloudflare Pages) 에서 배포 완료~~ (무효)
+- ~~ADR-0001 준수: CF Pages 가 정적 호스팅만~~ (무효; 아직 검증 안 됨)
+- 향후 배포 시 본 이슈 절차대로 진행: Root directory `web/`, build output `web/dist`, env `VITE_SUPABASE_URL` + `VITE_SUPABASE_ANON_KEY`, `web/public/_redirects` 에 `/*  /index.html  200`.
